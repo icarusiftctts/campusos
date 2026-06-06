@@ -6,7 +6,7 @@ import 'package:hive/hive.dart';
 import '../../features/flashcards/data/models/flashcard_model.dart';
 
 class GeminiFallbackService {
-  static const String _apiKey = '';
+  static const String _apiKey = 'REMOVED';
 
   late final GenerativeModel _model;
 
