@@ -6,11 +6,15 @@ import 'package:hive/hive.dart';
 import '../../features/flashcards/data/models/flashcard_model.dart';
 
 class GeminiFallbackService {
-  static const String _apiKey = 'REMOVED';
+  // Passed at build time: flutter run --dart-define=GEMINI_API_KEY=your_key
+  static const String _apiKey = String.fromEnvironment('GEMINI_API_KEY');
 
   late final GenerativeModel _model;
 
   GeminiFallbackService() {
+    if (_apiKey.isEmpty) {
+      throw StateError('Build with --dart-define=GEMINI_API_KEY=your_key');
+    }
     _model = GenerativeModel(
       model: 'gemini-2.5-flash',
       apiKey: _apiKey,

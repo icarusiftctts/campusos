@@ -19,7 +19,6 @@ class _RecorderScreenState extends State<RecorderScreen> {
 
   final SpeechService _speechService = SpeechService();
 
-  final GeminiFallbackService _llmService = GeminiFallbackService();
   Duration duration = Duration.zero;
 
   @override
@@ -59,7 +58,7 @@ class _RecorderScreenState extends State<RecorderScreen> {
         'lectures',
       ).add(lecture);
 
-      await _llmService.generateFlashcards(
+      await GeminiFallbackService().generateFlashcards(
         transcript: transcript,
         deckName: lecture.title,
       );

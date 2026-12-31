@@ -1,5 +1,4 @@
 import 'package:campus_os/features/attendance/presentation/screens/attendance_dashboard_page.dart';
-import 'package:campus_os/features/attendance/presentation/screens/attendance_screen.dart';
 import 'package:campus_os/features/calendar/presentation/screens/calendar_screen.dart';
 import 'package:campus_os/features/expenses/presentation/screens/expenses_screen.dart';
 import 'package:campus_os/features/flashcards/presentation/screens/study_screen.dart';
