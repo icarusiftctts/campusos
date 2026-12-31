@@ -4,7 +4,7 @@
 
 A hackathon prototype of one app for student life: lectures, attendance and daily essentials. I built it in a day, on 6 June 2026, with Flutter, Riverpod, Firebase and Gemini.
 
-The most complete idea is **lecture to flashcards**. The app listens to a lecture, transcribes it on the phone, and asks Gemini to turn the transcript into ten question-and-answer cards.
+The most complete idea is **lecture to flashcards**. The app listens to a lecture, transcribes it with the phone's speech recognition, and asks Gemini to turn the transcript into ten question-and-answer cards.
 
 ## What works and what doesn't
 
@@ -13,9 +13,9 @@ The most complete idea is **lecture to flashcards**. The app listens to a lectur
 | Google sign-in with Firebase, profile saved to Firestore | Built |
 | Live transcription of lectures | Built |
 | Flashcard generation with Gemini, saved offline in Hive | Built |
-| "How many classes can I miss?" attendance calculator | Built, shown with sample data |
 | On-device generation with Gemma through a Kotlin platform channel | Written, not connected to the UI |
-| Attendance import from a PDF | Written, not connected to the UI |
+| Attendance dashboard from an uploaded PDF | Screens built, Gemini extraction not connected |
+| "How many classes can I miss?" calculator | Logic written and tested, not connected to the UI |
 | Flashcard review, document scanner | Interface only |
 | Calendar, expenses, notifications, progress | Placeholder screens |
 
